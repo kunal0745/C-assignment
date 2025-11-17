@@ -14,7 +14,7 @@ namespace Assignment_1
             }
             float avg = sum / scores.Length;
             Console.WriteLine("Average Score: " + avg);
-            Console.WriteLine("Developed By Gaurav Roll-16");
+            Console.WriteLine("Developed By Kunal Agrawal");
         }
     }
 }

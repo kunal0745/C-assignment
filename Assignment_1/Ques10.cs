@@ -19,7 +19,7 @@ namespace Assignment_1
                 }
             }
             Console.WriteLine("Common Elements: " + string.Join(" ", common));
-            Console.WriteLine("Developed By Gaurav Roll-16");
+            Console.WriteLine("Developed By Kunal Agrawal");
         }
     }
 }
